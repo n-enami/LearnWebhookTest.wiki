@@ -14,9 +14,3 @@ Welcome to the LearnWebhookTest wiki!
 `https://github.com/n-enami/LearnWebhookTest/wiki/_new`
 
 
-あいうえお
-かきくけこ
-さしすせそ
-たちつてと
-なにぬねの
-はひふへほ
