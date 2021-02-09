@@ -12,4 +12,11 @@ Welcome to the LearnWebhookTest wiki!
 2.Canada
 
 `https://github.com/n-enami/LearnWebhookTest/wiki/_new`
-aaaaaaa
+
+
+あいうえお
+かきくけこ
+さしすせそ
+たちつてと
+なにぬねの
+はひふへほ
